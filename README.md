@@ -105,6 +105,7 @@ I run **KaYen Software**, a small studio in Ankara. I studied 3D modelling and a
 <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge" alt="Photoshop"/>
 <img src="https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge" alt="Illustrator"/>
 <img src="https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge" alt="After Effects"/>
+<img src="https://img.shields.io/badge/Animate-FF4D00?style=for-the-badge" alt="Animate"/>
 <img src="https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge" alt="Premiere Pro"/>
 <img src="https://img.shields.io/badge/Audition-00E4BB?style=for-the-badge" alt="Audition"/>
 
