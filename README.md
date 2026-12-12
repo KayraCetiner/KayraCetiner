@@ -20,6 +20,7 @@ I run **KaYen Software**, a small studio in Ankara. I studied 3D modelling and a
 
 - Sites that open fast on a phone and still feel alive
 - Apps where the design is part of how the thing works
+- Custom electronics: PCBs and microcontroller firmware
 - Plain talk and clear prices, agreed before work starts
 
 ---
@@ -79,6 +80,7 @@ I run **KaYen Software**, a small studio in Ankara. I studied 3D modelling and a
 <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift"/>
 <img src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white" alt="Xcode"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
 <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
 <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge" alt="C#"/>
 <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET"/>
@@ -88,6 +90,13 @@ I run **KaYen Software**, a small studio in Ankara. I studied 3D modelling and a
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
 <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+
+**Hardware & embedded**<br/>
+<img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino"/>
+<img src="https://img.shields.io/badge/MicroPython-2B2728?style=for-the-badge&logo=micropython&logoColor=white" alt="MicroPython"/>
+<img src="https://img.shields.io/badge/Assembly-654FF0?style=for-the-badge" alt="Assembly"/>
+<img src="https://img.shields.io/badge/PCB_Design-0B6E4F?style=for-the-badge" alt="PCB Design"/>
+<img src="https://img.shields.io/badge/Electronics-FF2A3C?style=for-the-badge" alt="Electronics"/>
 
 **3D, games & CAD**<br/>
 <img src="https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white" alt="Blender"/>
